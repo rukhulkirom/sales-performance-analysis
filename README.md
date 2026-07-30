@@ -30,13 +30,13 @@ The objective is to uncover business opportunities, identify performance trends,
 
 ## Dashboard Preview
 
-![Dashboard Page 1](images/dashboard-page1.png)
+![Dashboard Page 1](images/dashboard-page1.jpg)
 
-![Dashboard Page 2](images/dashboard-page2.png)
+![Dashboard Page 2](images/dashboard-page2.jpg)
 
-![Dashboard Page 3](images/dashboard-page3.png)
+![Dashboard Page 3](images/dashboard-page3.jpg)
 
-![Dashboard Page 4](images/dashboard-page4.png)
+![Dashboard Page 4](images/dashboard-page4.jpg)
 
 ---
 
