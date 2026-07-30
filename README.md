@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-Data%20Analysis-013243?logo=numpy)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![EDA](https://img.shields.io/badge/EDA-Exploratory%20Analysis-orange)
@@ -28,7 +27,7 @@ The objective is to uncover business opportunities, identify performance trends,
 
 ---
 
-## Dashboard Preview
+## 🖥️ Dashboard Preview
 
 ![Dashboard Page 1](images/dashboard-page1.jpg)
 
@@ -101,7 +100,6 @@ After preprocessing, the dataset was cleaned by:
 ### Libraries
 
 - pandas
-- numpy
 - matplotlib
 
 ### Business Intelligence
@@ -261,14 +259,16 @@ sales-performance-analysis/
 ├── dashboard/
 │   └── Sales Performance Dashboard.pbix
 │
-├── reports/
-│   └── Business_Insight.md
+├── report/
+│   └── Business Insight.md
 │
 ├── images/
-│   ├── dashboard-page1.png
-│   ├── dashboard-page2.png
-│   ├── dashboard-page3.png
-│   └── dashboard-page4.png
+│   ├── dashboard-page1.jpg
+│   ├── dashboard-page2.jpg
+│   ├── dashboard-page3.jpg
+│   └── dashboard-page4.jpg
+│
+├── .gitignore
 │
 ├── README.md
 │
